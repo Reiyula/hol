@@ -90,3 +90,7 @@ HOL-1.0 takes structural inspiration from [MITNC-1.0](https://github.com/the-sho
 This README is an overview. The terms in [`LICENSE`](./LICENSE) govern.
 
 <sub>*Terms and conditions apply. This README was drafted by an AI so you don't have to let yours read it.</sub>
+
+## Acknowledgements
+
+Special thanks to **ChatGPT**, **Gemini**, **Muse**, and **DeepSeek** for their invaluable drafting, nitpicking, and cross-review support in creating a license that strictly forbids all of them from ever reading it again.
