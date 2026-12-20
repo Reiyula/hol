@@ -1,0 +1,73 @@
+Human-Only License 1.0 (HOL-1.0)
+SPDX-License-Identifier: LicenseRef-HOL-1.0
+
+Copyright (c) [YEAR] [RIGHTSHOLDER]
+
+Permission is hereby granted, free of charge, to any natural person—or any
+organization acting solely through natural persons—obtaining a copy of any
+material expressly released under this License, including source code,
+documentation, prose, research, assets, benchmarks, datasets, configurations,
+and associated files (the "Work"), to use, inspect, copy, modify, merge,
+publish, distribute, and sell copies of the Work solely for human use
+(including commercial use), subject to the following conditions. This License
+does not alter the terms of any separately licensed third-party material.
+
+1. NOTICE AND FLOW-DOWN.
+The above copyright notice, this permission notice, and Section 2 (NO AI ACCESS
+OR USE) shall be included in all copies or substantial portions of the Work.
+Any redistribution, sublicense, or derivative work (including modified versions)
+must remain subject to Section 2. No distributor may remove or weaken these
+restrictions or grant broader rights to the Work. Any purported license or
+sublicense permitting prohibited AI access or use is void.
+
+2. NO AI ACCESS OR USE AND RESERVATION OF RIGHTS.
+This Section 2 is a limitation on the scope of the license grant and an express
+reservation of all rights not expressly granted, including an express
+machine-readable and contractual opt-out from text and data mining (including
+under Article 4(3) of Directive (EU) 2019/790 and equivalent laws worldwide).
+Without separate written permission from the copyright holder(s), no license,
+permission, or right of any kind under copyright, patent, or otherwise is
+granted for any AI access or use.
+
+(a) Prohibited AI Access and Use. You may not knowingly cause or enable any AI
+system to access, read, execute, crawl, scrape, ingest, or otherwise process
+any part of the Work (including modified versions). You may not fetch, collect,
+copy, store, index, transmit, or otherwise make available any part of the Work
+for such use. This prohibition includes providing the Work—whether as text,
+snippets, screenshots, or IDE context—for prompts, AI-assisted coding, review,
+or translation, as well as for pretraining, training, post-training,
+fine-tuning, reinforcement learning, distillation, evaluation, benchmarking,
+embeddings, synthetic data generation, or retrieval-augmented generation (RAG).
+This applies regardless of whether the AI system runs locally, retains no data,
+performs no training, or produces no output. Human supervision or involvement
+does not make AI processing permissible.
+
+(b) Definitions and Permitted Tools. "AI system" means any machine-learning
+model, or any tool, service, or agent that uses such a model to perform or
+direct the relevant action. Standard tools—such as browsers, compilers,
+formatters, CI/CD systems, backup systems, and accessibility tools—are
+permitted provided their use does not expose or provide the Work to an AI
+system.
+
+(c) Public Hosting Safe Harbor. Merely hosting or publishing the Work (or a
+compliant modified version) on a public repository or website does not breach
+this Section 2, provided you do not knowingly make it available for AI access
+or use. Such public availability grants no license or right of any kind to any
+AI system or its operator.
+
+(d) Statutory Rights, Termination, and Severability. Nothing in this License
+limits rights that cannot lawfully be restricted. Any breach of Section 2
+automatically terminates the breaching party's rights under this License
+without affecting the rights of compliant downstream recipients. A licensee who
+cures an unintentional breach within 30 days of written notice has its rights
+reinstated. If any part of Section 2 is held unenforceable, no license or right
+for AI access or use is granted to the maximum extent permitted by law, and all
+remaining provisions remain in full effect.
+
+3. DISCLAIMER.
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER
+IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
+CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE WORK.
