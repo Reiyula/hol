@@ -2,6 +2,9 @@
 
 [![License: HOL-1.0](https://img.shields.io/badge/License-HOL--1.0-red.svg)](./LICENSE)
 ![Crafted: 100% AI | 0% Human](https://img.shields.io/badge/Crafted-100%25%20AI%20%7C%200%25%20Human-ff69b4)
+![Species: Carbon-Based Only](https://img.shields.io/badge/Species-Carbon--Based%20Only-brightgreen)
+![Days Without AI: 0](https://img.shields.io/badge/Days%20Without%20AI-0-orange)
+![Vibe Coded: Absolutely Not*](https://img.shields.io/badge/Vibe%20Coded-Absolutely%20Not*-blueviolet)
 
 HOL-1.0 permits human use, including commercial use, and restricts AI access and use with a narrow exception for inline IDE completion.
 
@@ -62,8 +65,28 @@ Optional README badge:
 - This repository does not provide legal advice.
 - The example [`robots.txt`](./robots.txt) is for self-hosted documentation sites. Serve it at your site's root. A copy in a GitHub-hosted repository does not control crawling of that repository, and crawler directives do not replace the license.
 
+## FAQ
+
+**Q: Was this repository written by AI?**
+
+A: HOL-1.0 applies prospectively upon publication. Any pre-existing silicon-based contributions are grandfathered in as historical artifacts.
+
+**Q: Can I paste this license into an LLM and ask it to summarize it for me?**
+
+A: No (see Section 2(a)). Please read it using your biological eyeballs.
+
+**Q: What if my IDE's autocomplete starts refactoring multiple files on its own?**
+
+A: Transient, non-retaining inline autocomplete is permitted under Section 2(b). If it exhibits autonomous agent behavior, immediately unplug your Ethernet cable.
+
+**Q: How do I prove I am human before contributing?**
+
+A: Complete the biological verification checklist in the Pull Request template and mentally select all squares containing traffic lights.
+
 ## Background
 
 HOL-1.0 takes structural inspiration from [MITNC-1.0](https://github.com/the-shop/mitnc). Its restriction is based on use, not on the identity of a particular company or model provider.
 
 This README is an overview. The terms in [`LICENSE`](./LICENSE) govern.
+
+<sub>*Terms and conditions apply. This README was drafted by an AI so you don't have to let yours read it.</sub>
