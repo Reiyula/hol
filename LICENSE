@@ -27,33 +27,38 @@ machine-readable and contractual opt-out from text and data mining (including
 under Article 4(3) of Directive (EU) 2019/790 and equivalent laws worldwide).
 Without separate written permission from the copyright holder(s), no license,
 permission, or right of any kind under copyright, patent, or otherwise is
-granted for any AI access or use.
+granted for any prohibited AI access or use.
 
-(a) Prohibited AI Access and Use. You may not knowingly cause or enable any AI
-system to access, read, execute, crawl, scrape, ingest, or otherwise process
-any part of the Work (including modified versions). You may not fetch, collect,
-copy, store, index, transmit, or otherwise make available any part of the Work
-for such use. This prohibition includes providing the Work—whether as text,
-snippets, screenshots, or IDE context—for prompts, AI-assisted coding, review,
-or translation, as well as for pretraining, training, post-training,
-fine-tuning, reinforcement learning, distillation, evaluation, benchmarking,
-embeddings, synthetic data generation, or retrieval-augmented generation (RAG).
-This applies regardless of whether the AI system runs locally, retains no data,
-performs no training, or produces no output. Human supervision or involvement
-does not make AI processing permissible.
+(a) Prohibited AI Access and Use. Except as expressly permitted in Section 2(b),
+you may not knowingly cause or enable any AI system to access, read, execute,
+crawl, scrape, ingest, or otherwise process any part of the Work (including
+modified versions). You may not fetch, collect, copy, store, index, transmit,
+or otherwise make available any part of the Work for such use. This prohibition
+includes providing the Work—whether as text, snippets, or screenshots—for
+prompts, autonomous or semi-autonomous agent execution, AI-assisted code
+generation, review, or translation, as well as for pretraining, training,
+post-training, fine-tuning, reinforcement learning, distillation, evaluation,
+benchmarking, embeddings, synthetic data generation, or retrieval-augmented
+generation (RAG). Except for the narrow exception in Section 2(b), this applies
+regardless of whether the AI system runs locally, retains no data, performs no
+training, or produces no output. Human supervision or involvement does not make
+prohibited AI processing permissible.
 
 (b) Definitions and Permitted Tools. "AI system" means any machine-learning
 model, or any tool, service, or agent that uses such a model to perform or
-direct the relevant action. Standard tools—such as browsers, compilers,
-formatters, CI/CD systems, backup systems, and accessibility tools—are
-permitted provided their use does not expose or provide the Work to an AI
-system.
+direct the relevant action. Standard non-AI tools—such as browsers, compilers,
+formatters, language servers (LSP), CI/CD systems, backup systems, and
+accessibility tools—are permitted provided their use does not expose or provide
+the Work to an AI system. Transient, inline IDE code completion (autocomplete)
+powered by a model is also permitted solely during a human user's active
+editing session, provided the Work is not retained, stored, indexed, or used
+for training, fine-tuning, evaluation, or autonomous agent execution.
 
 (c) Public Hosting Safe Harbor. Merely hosting or publishing the Work (or a
 compliant modified version) on a public repository or website does not breach
-this Section 2, provided you do not knowingly make it available for AI access
-or use. Such public availability grants no license or right of any kind to any
-AI system or its operator.
+this Section 2, provided you do not knowingly make it available for prohibited
+AI access or use. Such public availability grants no license or right of any
+kind to any AI system or its operator.
 
 (d) Statutory Rights, Termination, and Severability. Nothing in this License
 limits rights that cannot lawfully be restricted. Any breach of Section 2
@@ -61,8 +66,8 @@ automatically terminates the breaching party's rights under this License
 without affecting the rights of compliant downstream recipients. A licensee who
 cures an unintentional breach within 30 days of written notice has its rights
 reinstated. If any part of Section 2 is held unenforceable, no license or right
-for AI access or use is granted to the maximum extent permitted by law, and all
-remaining provisions remain in full effect.
+for prohibited AI access or use is granted to the maximum extent permitted by
+law, and all remaining provisions remain in full effect.
 
 3. DISCLAIMER.
 THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,

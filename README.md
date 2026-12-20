@@ -1,6 +1,9 @@
 # Human-Only License 1.0
 
-The Human-Only License 1.0 (HOL-1.0) is a source-available license that permits human use, including commercial use, while withholding permission for AI systems to access or process the licensed material.
+[![License: HOL-1.0](https://img.shields.io/badge/License-HOL--1.0-red.svg)](./LICENSE)
+![Crafted: 100% AI | 0% Human](https://img.shields.io/badge/Crafted-100%25%20AI%20%7C%200%25%20Human-ff69b4)
+
+HOL-1.0 permits human use, including commercial use, and restricts AI access and use with a narrow exception for inline IDE completion.
 
 - **License text:** [LICENSE](./LICENSE)
 - **Version:** 1.0
@@ -11,25 +14,53 @@ The Human-Only License 1.0 (HOL-1.0) is a source-available license that permits 
 
 HOL-1.0 applies only to material expressly released under it. It can be used for source code, documentation, written works, research materials, digital assets, and datasets. Separately licensed third-party material remains subject to its own terms.
 
-## Permissions and Restrictions
+## Permitted vs. Prohibited
 
-**Human use.** Individuals and organizations acting through individuals may use, inspect, copy, modify, distribute, and sell the licensed material, subject to the notice and redistribution requirements in the license.
-
-**AI access and use.** The license does not authorize AI systems to read, ingest, execute, or otherwise process the material without separate written permission from the copyright holder. The restriction covers both training and inference, including local models, AI-assisted coding and review, and retrieval-augmented generation. It applies even when the model does not retain the input or train on it.
-
-**Ordinary tooling and public hosting.** Browsers, compilers, CI systems, and backup tools are permitted when their use does not expose the material to AI. Merely publishing the material in a public repository or on a public website does not by itself violate the license or grant permission for AI access.
-
-## Adoption
-
-1. Copy [`LICENSE`](./LICENSE) into the project and replace `[YEAR]` and `[RIGHTSHOLDER]`.
-2. Identify the material covered by HOL-1.0 and preserve notices for any separately licensed material.
-3. Reference the license in project documentation and, where applicable, package metadata.
-
-| Ecosystem | Example |
+| Permitted | Prohibited without separate written permission |
 | --- | --- |
-| npm | `"license": "SEE LICENSE IN LICENSE"` |
-| Python (PEP 639) | `project.license = "LicenseRef-HOL-1.0"` and `project.license-files = ["LICENSE"]` |
-| Cargo | `package.license-file = "LICENSE"` in place of `package.license` |
+| Human use, inspection, modification, redistribution, and commercial use, subject to the license conditions. | Autonomous or semi-autonomous AI agent execution and AI-directed crawling, scraping, or indexing. |
+| Standard non-AI tools, including compilers, formatters, language servers (LSP), CI/CD, backup, and accessibility tools, provided they do not expose the work to AI. | Pretraining, training, post-training, fine-tuning, reinforcement learning, distillation, evaluation, benchmarking, synthetic data generation, embeddings, and RAG. |
+| Transient inline IDE completion during an active human editing session, with no retention, storage, indexing, training, fine-tuning, evaluation, or autonomous execution. | Providing text, snippets, or screenshots to AI for prompting, code generation, review, or translation outside the narrow completion exception. |
+| Merely hosting the work publicly, provided it is not knowingly made available for prohibited AI access or use. | Treating public availability as permission for AI access or use. |
+
+## How to Apply
+
+From your project root, set your year and rights holder and run the following. It won't overwrite an existing `LICENSE`.
+
+```sh
+YEAR=2026 RIGHTSHOLDER='Your Name' python3 - <<'PY'
+import os
+from pathlib import Path
+from urllib.request import urlopen
+
+with urlopen("https://raw.githubusercontent.com/Reiyula/hol/main/LICENSE", timeout=30) as response:
+    text = response.read().decode("utf-8")
+text = text.replace("[YEAR]", os.environ["YEAR"]).replace("[RIGHTSHOLDER]", os.environ["RIGHTSHOLDER"])
+with Path("LICENSE").open("x", encoding="utf-8", newline="\n") as target:
+    target.write(text)
+PY
+```
+
+Identify the material covered and preserve notices for separately licensed material.
+
+| Package metadata | Example |
+| --- | --- |
+| `package.json` | `"license": "SEE LICENSE IN LICENSE"` |
+| `pyproject.toml` ([PEP 639](https://peps.python.org/pep-0639/), under `[project]`) | `license = "LicenseRef-HOL-1.0"` and `license-files = ["LICENSE"]` |
+| `Cargo.toml` (under `[package]`) | `license-file = "LICENSE"`; do not also set `license`. |
+
+Optional README badge:
+
+```md
+[![License: HOL-1.0](https://img.shields.io/badge/License-HOL--1.0-red.svg)](https://github.com/Reiyula/hol/blob/main/LICENSE)
+```
+
+## Important Notes
+
+- HOL-1.0 is source-available, not an OSI-approved open-source license. GitHub may display this custom license as “Other.”
+- Apply it only to works for which you own the copyright. It does not change separately licensed upstream terms.
+- This repository does not provide legal advice.
+- The example [`robots.txt`](./robots.txt) is for self-hosted documentation sites. Serve it at your site's root. A copy in a GitHub-hosted repository does not control crawling of that repository, and crawler directives do not replace the license.
 
 ## Background
 
