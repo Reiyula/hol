@@ -11,6 +11,7 @@ and associated files (the "Work"), to use, inspect, copy, modify, merge,
 publish, distribute, and sell copies of the Work solely for human use
 (including commercial use), subject to the following conditions. This License
 does not alter the terms of any separately licensed third-party material.
+The Work is licensed under HOL-1.0; later versions do not apply automatically.
 
 1. NOTICE AND FLOW-DOWN.
 The above copyright notice, this permission notice, and Section 2 (NO AI ACCESS
@@ -26,8 +27,7 @@ reservation of all rights not expressly granted, including an express
 machine-readable and contractual opt-out from text and data mining (including
 under Article 4(3) of Directive (EU) 2019/790 and equivalent laws worldwide).
 Without separate written permission from the copyright holder(s), no license,
-permission, or right of any kind under copyright, patent, or otherwise is
-granted for any prohibited AI access or use.
+permission, or right of any kind is granted for any prohibited AI access or use.
 
 (a) Prohibited AI Access and Use. Except as expressly permitted in Section 2(b),
 you may not knowingly cause or enable any AI system to access, read, execute,
@@ -46,13 +46,17 @@ prohibited AI processing permissible.
 
 (b) Definitions and Permitted Tools. "AI system" means any machine-learning
 model, or any tool, service, or agent that uses such a model to perform or
-direct the relevant action. Standard non-AI tools—such as browsers, compilers,
-formatters, language servers (LSP), CI/CD systems, backup systems, and
-accessibility tools—are permitted provided their use does not expose or provide
-the Work to an AI system. Transient, inline IDE code completion (autocomplete)
-powered by a model is also permitted solely during a human user's active
-editing session, provided the Work is not retained, stored, indexed, or used
-for training, fine-tuning, evaluation, or autonomous agent execution.
+direct the relevant action. Conventional, non-AI tools, such as browsers,
+compilers, language servers (LSP), formatters, CI/CD systems, static analyzers,
+backup systems, and accessibility tools, are not AI systems and are permitted
+provided their use does not expose or provide the Work to an AI system.
+
+Transient, inline IDE code completion (autocomplete) powered by a model is
+permitted only during a human user's active editing session and may access
+only the currently open file, without repository-level indexing. The Work must
+not be retained, stored, or indexed locally or in the cloud, or used for
+training, fine-tuning, evaluation, or autonomous agent execution. If any of
+these conditions cannot be verified, the exception does not apply.
 
 (c) Public Hosting Safe Harbor. Merely hosting or publishing the Work (or a
 compliant modified version) on a public repository or website does not breach
